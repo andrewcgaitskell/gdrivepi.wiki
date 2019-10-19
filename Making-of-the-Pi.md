@@ -43,3 +43,12 @@ I am going to start again with a full Raspian install
 The following looks like a good guide to setting up and connecting to an nfs server - it will be the firs thing I do when new pi is built
 
 https://pimylifeup.com/raspberry-pi-nfs/
+
+===============================================================
+started again with full raspian install
+
+it automatically mounted drive
+
+https://www.raspberrypi.org/documentation/configuration/external-storage.md
+
+ 
