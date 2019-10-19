@@ -51,4 +51,22 @@ it automatically mounted drive
 
 https://www.raspberrypi.org/documentation/configuration/external-storage.md
 
- 
+formally going to mount drive following the above
+
+sudo apt install exfat-fuse
+
+sudo apt install ntfs-3g
+
+above was already installed
+
+unable to mount drive as it says Mount is denied because the NTFS volume is already exclusively opened
+
+had to umount automatic mount before mounting to chosen mount
+
+UUID=F87C7C237C7BDAB8 /mnt/gdrive FSTYPE defaults,auto,users,rw,nofail,umask=000 0 0
+
+sudo nano /etc/fstab
+
+
+
+
