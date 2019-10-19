@@ -1,0 +1,45 @@
+Started with Raspian Lite
+
+https://www.raspberrypi.org/downloads/noobs/
+
+Successfully mounted 4Tb Storage device using
+
+https://www.raspberrypi.org/documentation/configuration/external-storage.md
+
+Installed rclone
+
+Config worked : spelt remote wrong a number of times
+
+https://rclone.org/remote_setup/
+
+good video showing upload of single file https://www.youtube.com/watch?v=uI7OdUXhREI
+
+https://rclone.org/drive/
+
+Then had to install raspberrypi-ui-mods as rclone needed to authorise
+
+Tried https://rclone.org/commands/rclone_authorize/
+
+Then had to install Synaptic and then Chromium for rclone to get authorisation
+
+successfully got rclone sync to work - adding the -P flag gave useful feedback on progress of sync
+
+https://rclone.org/commands/rclone_sync/
+
+https://linoxide.com/file-system/configure-rclone-linux-sync-cloud/
+
+uncertain whether sudo is required when running rclone 
+
+Now want to setup the drive so it can be seen by all my devices.
+
+Getting errors with setting up nfs
+
+running the following : sudo update-rc.d nfs-common enable 
+
+gave : Failed to enable unit: Unit file /lib/systemd/system/nfs-common.service is masked.
+
+I am going to start again with a full Raspian install
+
+The following looks like a good guide to setting up and connecting to an nfs server - it will be the firs thing I do when new pi is built
+
+https://pimylifeup.com/raspberry-pi-nfs/
