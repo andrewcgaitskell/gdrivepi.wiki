@@ -71,6 +71,8 @@ To unmount either the following or shutdown pi
 
 sudo umount /mnt/gdrive
 
+it failed! needed to change fstype to ntfs
 
+UUID=F87C7C237C7BDAB8 /mnt/gdrive ntfs defaults,auto,users,rw,nofail,umask=000 0 0
 
 
