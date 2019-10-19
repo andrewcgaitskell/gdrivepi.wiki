@@ -86,3 +86,13 @@ above already up to date
 start sync
 
 rclone sync /mnt/gdrive gdrive:gdrive -P
+
+============================
+
+lost the chain a bit
+
+now installing postgrs
+
+https://opensource.com/article/17/10/set-postgres-database-your-raspberry-pi
+
+
