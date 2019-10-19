@@ -67,6 +67,10 @@ UUID=F87C7C237C7BDAB8 /mnt/gdrive FSTYPE defaults,auto,users,rw,nofail,umask=000
 
 sudo nano /etc/fstab
 
+To unmount either the following or shutdown pi
+
+sudo umount /mnt/gdrive
+
 
 
 
