@@ -83,4 +83,6 @@ sudo apt-get samba-common-bin
 
 above already up to date
 
+start sync
 
+rclone sync /mnt/gdrive gdrive:gdrive -P
