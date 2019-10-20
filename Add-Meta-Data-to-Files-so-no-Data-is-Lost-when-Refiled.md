@@ -6,5 +6,9 @@ https://apple.stackexchange.com/questions/222342/terminal-command-to-get-all-of-
 
 https://pypi.org/project/piexif/#history
 
+https://en.wikipedia.org/wiki/Extensible_Metadata_Platform
+
+
+
 Add as many meta data tags to files as possible
 
